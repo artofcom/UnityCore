@@ -244,7 +244,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: aeaff566637c99b4c8717c5e2d8a7166, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Rotator
-  rotationSpeed: {x: 0, y: 30, z: 0}
+  rotationSpeed: {x: 0, y: 40, z: 0}
 --- !u!1 &330585543
 GameObject:
   m_ObjectHideFlags: 0
